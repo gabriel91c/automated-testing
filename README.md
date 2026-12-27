@@ -1,25 +1,21 @@
 # Automated Testing
 
-[Exemple din prezentări](Exemple%20din%20prezentari/README.md)
+Am scris șapte teste Pytest pentru a verifica operații numerice, citirea unei configurații și comportamentul unui exemplu cu logging.
 
-Fixturi, parametrizare, simularea fișierelor și logging din exemplele Pytest. Funcția adunare a fost completată pentru testul parametrizat.
+```mermaid
+flowchart LR
+    A["Fixturi"] --> B["Cazuri parametrizate"] --> C["Verificări"] --> D["Raport Pytest"]
+```
 
-## Pornire cu Python 3.12
+**7 teste trecute** · 2 teste cu fixturi, 3 cazuri parametrizate, 1 test cu fișier simulat și 1 test cu logging.
 
-Într-un mediu virtual pentru proiect, din acest director, rulează
+## Detalii
 
-~~~sh
+O fixtură furnizează lista de numere. Parametrizarea verifică trei perechi de valori, iar `mock_open` simulează citirea fișierului JSON.
+
+Într-un mediu virtual Python 3.12, din directorul proiectului, rulează
+
+```sh
 python -m pip install -r requirements.txt
 python -m pytest -v
-~~~
-
-## Referințe didactice
-
-- Python 3.0 Lesson25 RO.pptx • slide-uri 4
-- Python 3.0 Lesson26 RO.pptx • slide-uri 4
-- Python 3.0 Lesson27 RO.pptx • slide-uri 8
-- Python 3.0 Lesson28 RO.pptx • slide-uri 5
-
-## Verificare
-
-7 teste Pytest trecute. Testele au fost făcute fără dispozitive fizice.
+```
